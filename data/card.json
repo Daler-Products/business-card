@@ -1,0 +1,24 @@
+{
+  "name": "Daler Salimov",
+  "title": "Software Engineer",
+  "company": "Tech Company",
+  "bio": "Building cool things with code. Passionate about clean architecture and great user experiences.",
+  "photo": "https://api.dicebear.com/8.x/initials/svg?seed=DS&backgroundColor=6c63ff&textColor=ffffff",
+  "email": "daler@example.com",
+  "phone": "+998 90 123 4567",
+  "website": "https://example.com",
+  "socials": {
+    "linkedin": "https://linkedin.com/in/daler",
+    "github": "https://github.com/daler",
+    "telegram": "@daler",
+    "instagram": ""
+  },
+  "theme": {
+    "bgColor": "#ffffff",
+    "textColor": "#1a1a2e",
+    "accentColor": "#6c63ff",
+    "font": "Inter",
+    "layout": "classic",
+    "darkMode": false
+  }
+}
